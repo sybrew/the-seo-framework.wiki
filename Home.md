@@ -1,4 +1,4 @@
-**The SEO Framework GitHub wiki is currently only utilized for internal debugging purposes only.**
+**The SEO Framework GitHub wiki is currently only utilized for internal debugging purposes.**
 
 If you wish to view the API docs, please use the links below.
 
