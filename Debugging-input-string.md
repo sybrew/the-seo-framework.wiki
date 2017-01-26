@@ -4,7 +4,7 @@ When input, the output should always be a one-liner, without JS alerts, displaye
 
 `... [3x dot] => … [1x U+2026]`
 
-`'&nbsp; - %c2%a0' => ‘ - ‘`
+`'&nbsp;- %c2%a0' => ‘ -  ‘`
 
 `\\ [2x bsol] => \\ [2x &#92;]`
 
